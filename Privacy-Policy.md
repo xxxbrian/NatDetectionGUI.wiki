@@ -1,0 +1,1 @@
+[NatDetectionGUI](https://github.com/xxxbrian/NatDetectionGUI) does not have access to any of your data. It does not store anything anywhere.
